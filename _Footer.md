@@ -1,0 +1,5 @@
+### [1. Feladat](https://github.com/phenyo97/Linux-ismeretek/wiki/1.-Feladat)
+### [2. Futási környezet](https://github.com/phenyo97/Linux-ismeretek/wiki/2.-Fut%C3%A1si-k%C3%B6rnyezet)
+### [3. Első indítás](https://github.com/phenyo97/Linux-ismeretek/wiki/3.-Els%C5%91-ind%C3%ADt%C3%A1s)
+### [4. lotto.sh](https://github.com/phenyo97/Linux-ismeretek/wiki/4.-lotto.sh)
+### [5. Forrás](https://github.com/phenyo97/Linux-ismeretek/wiki/5.-Forr%C3%A1s)
