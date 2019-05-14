@@ -1,1 +1,1 @@
-A **Linux ismeretek** egyetemi tantárgy keretein belül megismerkedhettünk a **Linux** felépítésével, hasznosságával, felhasználási területeivel. Ezen felül az **Oracle VM VirtualBox** 
+A **Linux ismeretek** egyetemi tantárgy keretein belül megismerkedhettünk a Linux felépítésével, hasznosságával, felhasználási területeivel. Ezen felül az **Oracle VM VirtualBox**-ban megtanulhattunk virtuális számítógépet létrehozni, nálunk ez a Linux-os számítógép volt, de ezen felül még sok más rendszer elkészítésére képes. Ezek után pedig a tanórák jelentős részét a **Terminal** képezte.
